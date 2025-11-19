@@ -85,3 +85,4 @@ This is my beginner data analysis project.
 I plan to extend it later with Power BI dashboards and advanced Python visualizations (Matplotlib/Seaborn).
 
 👏 Feedback is welcome! This is my first end-to-end project combining multiple tools.
+#this is the end#
